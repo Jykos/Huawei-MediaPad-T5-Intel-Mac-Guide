@@ -1,5 +1,7 @@
 # Huawei MediaPad T5 — Intel macOS installation guide
 
+**English** | [Deutsch](README.de.md)
+
 **Confirmed working on one AGS2-L09:** permanent bootloader unlock, TWRP, LineageOS 18.1 (Android 11), Google Play Store and SD card setup. No Windows, Linux VM or Homebrew was used. The owner reported noticeably smoother performance.
 
 ## 1. Tested environment and warnings
@@ -157,4 +159,4 @@ This is a community success report, not official support. Exact tool revisions, 
 
 ## Credits and licensing
 
-Thanks to the PotatoNV, Huawei USB Update Tool, TWRP, DarkJoker360/LineageOS, Open GApps and MediaPad T5 guide contributors. This repository contains original documentation only; third-party software retains its own licenses.
+Thanks to the PotatoNV, Huawei USB Update Tool, TWRP, DarkJoker360/LineageOS, Open GApps and MediaPad T5 guide contributors. This repository contains original documentation only, licensed under [CC BY 4.0](LICENSE.md); third-party software retains its own licenses.
